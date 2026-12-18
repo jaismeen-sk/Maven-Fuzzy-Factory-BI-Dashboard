@@ -27,5 +27,4 @@ Analyzed multi-channel e-commerce performance for "maven fuzzy factory" across 6
 
 📂 Repository Contents
 * `maven_final.pbix` — Interactive Power BI Desktop dashboard featuring custom dark-mode UI, DAX measures, 3-page navigation, and Smart Narrative AI.
-* `maven_final.pdf` — High-resolution export of all three dashboard pages (`Overall View`, `Sales View`, and `Marketing View`).
-* `Maven_Fuzzy_Factory_Step_By_Step_Guide.pdf` — Complete technical documentation covering SQL queries, DAX formulas, and data modeling steps.
+* `maven_dashboard_screenshot.pdf` — High-resolution export of all three dashboard pages (`Overall View`, `Sales View`, and `Marketing View`).
